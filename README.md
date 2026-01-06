@@ -23,4 +23,4 @@ GRID
 ![GRID](assets/grid.png)
 
 Filtros
-![Filtros](asstes/grid_col.png)
+![Filtros](assets/grid_col.png)

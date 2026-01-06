@@ -57,7 +57,6 @@ function checked(array $arr, string $v): string { return in_array($v, $arr, true
     <!-- Formulario temporal para filtros en tiempo real (GET) -->
     <form class="nav-inner" method="get" action="grid.php" id="filterForm">
         <div style="text-align: center;">
-            <h2>JUAN JOSE GUZMAN GOMEZ</h2>
         </div>
         <div class="nav-grid">
             <!-- COLUMNAS: dropdown -->

@@ -27,11 +27,11 @@ SET time_zone = "+00:00";
 -- Estructura de tabla para la tabla `catedras`
 --
 
-CREATE DATABASE academy_db
+CREATE DATABASE educar
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_general_ci;
 
-USE academy_db;
+USE educar;
 
 CREATE TABLE `catedras` (
   `codigo` int(11) NOT NULL COMMENT 'Código interno',

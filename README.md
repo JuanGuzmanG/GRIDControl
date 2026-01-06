@@ -15,3 +15,12 @@ TENER EN CUENTA:
 FUNCIONAMIENTO:
 
 Las preferencias de búsqueda se guardan al darle "guardar preferencias" esta se guarda en formato JSON, permitiendo al usuario probar diferentes filtros sin perder su preferencia ya guardada. En caso de que el usuario se arrepienta de los filtros realizados, puede cerrar sesión y, al iniciar nuevamente, encontrará su preferencia almacenada o, si prefiere los nuevos filtros, puede guardar preferencias y sobrescribir los guardados anteriormente.
+
+Preferencias por usuario
+![login](assets/login.png)
+
+GRID
+![GRID](assets/grid.png)
+
+Filtros
+![Filtros](asstes/grid_col.png)

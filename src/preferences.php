@@ -2,9 +2,6 @@
 declare(strict_types=1);
 require_once __DIR__.'/db.php';
 
-/**
- * Obtiene o crea el ID (codigo) del usuario en la tabla usuarios
- */
 function get_user_id(PDO $pdo, string $username): int {
     // Buscar usuario existente
     $stmt = $pdo->prepare('SELECT codigo FROM usuarios WHERE identifica = ?');
@@ -25,10 +22,6 @@ function get_user_id(PDO $pdo, string $username): int {
 
     return (int)$pdo->lastInsertId();
 }
-
-/**
- * Obtiene las preferencias guardadas del usuario
- */
 function get_prefs(PDO $pdo, int $userId): ?array {
     $stmt = $pdo->prepare('SELECT preferencias FROM usuarios WHERE codigo = ?');
     $stmt->execute([$userId]);
@@ -46,9 +39,6 @@ function get_prefs(PDO $pdo, int $userId): ?array {
     return null;
 }
 
-/**
- * Guarda las preferencias del usuario en formato JSON
- */
 function save_prefs(PDO $pdo, int $userId, array $prefs): void {
     $json = json_encode($prefs, JSON_UNESCAPED_UNICODE | JSON_THROW_ON_ERROR);
     $stmt = $pdo->prepare('UPDATE usuarios SET preferencias = ? WHERE codigo = ?');
